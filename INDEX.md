@@ -21,12 +21,12 @@ Trigger window: 2024-12-30 .. 2026-12-30. No overlap with prior runs.
 | Folder | Paper | Year | Primary keywords matched |
 |---|---|---|---|
 | `MagneticEquilibriumReconstruction_VirtualMetrology/` | Rousseau et al., "TokaMark: A Comprehensive Benchmark for MAST Tokamak Plasma Models", arXiv:2602.10132 (KDD 2026) | 2026 | Magnetic Equilibrium Reconstruction, Virtual Metrology, Spatially Resolved Mapping, Plasma Uniformity Profiling |
-| `InverseProblemSolving_MagneticFluxFunction/` | Ewers et al. (Proxima Fusion), "CoilStellaration: A Dataset and Benchmark for Engineering-Aware Stellarator Coilset Generation", arXiv:2611.12689 | 2026 | Inverse Problem Solving, Magnetic Flux Function, Surrogate Modeling, Free-boundary Equilibrium |
+| `InverseProblemSolving_MagneticFluxFunction/` | Ewers et al. (Proxima Fusion), "CoilStellaration: A Dataset and Benchmark for Engineering-Aware Stellarator Coilset Generation", arXiv:2611.12689 | 2026 | Inverse Problem Solving, Magnetic Flux Function, Surrogate Modeling |
 | `VirtualMetrology_MicrowaveInterferometry/` | Gupta et al., "Benchmarking Sensor Robustness in Plasma Diagnostic Models: A Systematic Evaluation on TokaMark", arXiv:2607.11915 | 2026 | Virtual Metrology, Microwave Interferometry, Spatially Resolved Mapping |
 
 ## Running the reference code
 
-All six scripts depend only on numpy + torch:
+The six scripts below depend only on numpy + torch:
 
 ```
 pip install numpy torch

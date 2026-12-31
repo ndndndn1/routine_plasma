@@ -199,8 +199,8 @@ def main():
 
     plt.suptitle("Virtual Metrology: SVD vs Hand-crafted OES Features", fontsize=13)
     plt.tight_layout()
-    plt.savefig("oes_virtual_metrology.png", dpi=150)
-    print("\nFigure saved: oes_virtual_metrology.png")
+    plt.savefig("oes_virtual_metrology_2.png", dpi=150)
+    print("\nFigure saved: oes_virtual_metrology_2.png")
     print("Done.")
 
 

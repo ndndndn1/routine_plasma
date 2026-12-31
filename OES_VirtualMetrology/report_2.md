@@ -37,11 +37,11 @@
 No public code repository accompanies the IEEE TSM paper. We provide a self-contained reference implementation below.
 
 ## Reference code
-See `reference_code.py`. It:
+See `reference_code_2.py`. It:
 - generates synthetic OES signals (time × wavelength matrices) with embedded spectral features that correlate with a target critical dimension;
 - applies SVD to extract compact feature vectors;
 - trains Ridge Regression, MLP, and Random Forest models to predict CD from SVD features;
 - compares prediction accuracy across models and reports R² and RMSE;
 - plots predicted vs actual CD.
 
-Run: `python reference_code.py` (NumPy, Scikit-learn, Matplotlib required).
+Run: `python reference_code_2.py` (NumPy, Scikit-learn, Matplotlib required).

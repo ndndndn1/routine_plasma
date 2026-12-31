@@ -31,11 +31,11 @@ Re-expressing the EFIT inner loop in a modern ML framework, and replacing the Po
 
 ## Code
 
-The paper does not publish a code repository. `reference_code.py` is a self-contained PyTorch demonstration of the core idea:
+The paper does not publish a code repository. `reference_code_2.py` is a self-contained PyTorch demonstration of the core idea:
 
 1. Sets up a 65×65 (R, Z) mesh and a fixed-coefficient flux loop / magnetic probe array as the indirect-sensor model.
 2. Generates a synthetic ground-truth ψ from a known parameter vector α = (β_p-like, l_i-like, plasma current).
 3. Synthesises noisy measurements through the same forward operator.
 4. Runs the Picard + measurement-fit loop in pure PyTorch — Poisson via cached sparse LU, parameter update via linear least squares — and reports the LCFS-overlap ratio and per-iteration wall time. A small CNN warm-start is included to show the speed-up.
 
-Run with `python reference_code.py` (numpy + torch + scipy.sparse).
+Run with `python reference_code_2.py` (numpy + torch + scipy.sparse).
